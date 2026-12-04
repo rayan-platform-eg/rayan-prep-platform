@@ -1,1 +1,0 @@
-Rayan platform mirror
